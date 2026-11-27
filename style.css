@@ -1,0 +1,86 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+.container {
+  max-width: 1000px; /* Максимальна ширина - 1000px */
+  margin: 0 auto;     /* Магія! Центрує блок по горизонталі */
+  padding: 40px 20px; /* Не забуваємо про внутрішні відступи */
+}
+nav {
+    background-color: #183d09;
+    text-align: right;
+    padding: 15px;
+}
+nav a {
+    color: #acc714;
+    background-color: #454d1c;
+    border-radius: 15px;
+    font-size: 24px;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 10px;
+}
+h1 {
+    font-size: 50px;
+    color: #03300f;
+    background-color: #cbf03a;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    color: #164204;
+    text-align: center;
+}
+
+.section {
+    background-color: #648a54;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: #dcf2d3;
+}
+
+.hero {
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1)),
+        url('55508ad3-2943-4821-8ded-c4f1fd79b744-1024x768.jxl');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.btn {
+    background-color: #07fa24;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 2px solid white;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+    background-color: #183d09;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;    
+}
+
+footer a {
+    margin: 5px;
+}
